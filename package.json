@@ -1,5 +1,5 @@
 {
-  "name": "deepseek-thinker-mcp",
+  "name": "@iflow-mcp/deepseek-thinker-mcp",
   "version": "1.0.2",
   "description": "A MCP server for get deepseek COT",
   "type": "module",
